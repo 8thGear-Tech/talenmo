@@ -86,8 +86,8 @@ export default function CTASection() {
               Get in touch with TalenMo to discuss your hiring needs and discover how we
               can help your team grow.
             </p>
-            <Button href="mailto:Info@talenmo.biz" size="lg">
-              Get in Touch →
+                <Button href="https://forms.gle/ifZy2fysFkBVUXSR6" size="lg" external>
+              Hire Talent →
             </Button>
           </div>
         </div>

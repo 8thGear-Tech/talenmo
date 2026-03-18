@@ -17,9 +17,10 @@ export default function HeroSection() {
               sourcing, and screening to placement.
             </p>
             <div className="flex flex-wrap gap-4">
-              <Button href="/contact" size="lg">
-                Hire Talent →
-              </Button>
+            
+              <Button href="https://forms.gle/ifZy2fysFkBVUXSR6" size="lg" external>
+  Hire Talent →
+</Button>
               <Button href="/about" variant="outline" size="lg">
                 Learn More
               </Button>
