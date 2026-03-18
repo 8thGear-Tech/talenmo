@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useState } from "react";
 import { NAV_ITEMS } from "@/src/data/siteData";
+import Image from "next/image";
 
 export default function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -12,12 +13,15 @@ export default function Navbar() {
       <div className="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
         {/* Logo */}
         <Link href="/" className="flex items-center gap-2">
-          <div className="w-9 h-9 rounded-full bg-[#003366] flex items-center justify-center">
-            <span className="text-white font-bold text-sm">T</span>
-          </div>
-          <span className="font-bold text-[#003366] text-lg tracking-tight">TalenMo</span>
-        </Link>
-
+  <Image
+    src="/images/talenmo-logo.jpeg"
+    alt="TalenMo Logo"
+    width={200}
+    height={40}
+    className="object-contain"
+    priority
+  />
+</Link>
         {/* Desktop Nav */}
         <nav className="hidden md:flex items-center gap-8">
           {NAV_ITEMS.map((item) => (

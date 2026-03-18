@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { FOOTER_SECTIONS } from "@/src/data/siteData";
+import Image from "next/image";
 
 export default function Footer() {
   return (
@@ -8,12 +9,17 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-4 gap-10 mb-10">
           {/* Brand */}
           <div className="md:col-span-1">
-            <div className="flex items-center gap-2 mb-3">
-              <div className="w-9 h-9 rounded-full bg-[#003366] flex items-center justify-center">
-                <span className="text-white font-bold text-sm">T</span>
-              </div>
-              <span className="font-bold text-[#003366] text-lg">TalenMo</span>
-            </div>
+          {/* Logo */}
+<Link href="/" className="flex items-center gap-2">
+  <Image
+    src="/images/talenmo-logo.jpeg"
+    alt="TalenMo Logo"
+    width={200}
+    height={40}
+    className="object-contain"
+    priority
+  />
+</Link>
             <p className="text-sm text-gray-500 leading-relaxed">
               Connecting Top Talent with the Right Opportunities
             </p>
