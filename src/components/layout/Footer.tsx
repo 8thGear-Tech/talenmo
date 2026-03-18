@@ -52,7 +52,7 @@ export default function Footer() {
             </p>
             <p className="text-sm text-gray-500 mt-2">
               <span className="font-medium text-gray-700">Call Us:</span>{" "}
-              <a href="tel:+2348031010174" className="hover:text-[#003366] transition-colors">
+              <a href="tel:+2348032010124" className="hover:text-[#003366] transition-colors">
                 +234 803 201 0124
               </a>
             </p>

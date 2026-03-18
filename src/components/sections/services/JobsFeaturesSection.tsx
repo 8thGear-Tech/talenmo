@@ -50,7 +50,7 @@ export default function JobsFeaturesSection() {
               ))}
             </ul>
 
-            <Button href="/jobs" variant="outline">
+            <Button href="/services" variant="outline">
               View Open Roles →
             </Button>
           </div>

@@ -23,7 +23,7 @@ export default function OurStorySection() {
               Building high performing teams for Africa&apos;s next generation of businesses
             </h2>
             <p className="text-gray-500 text-sm leading-relaxed">
-              Founded in 2024, TalenMo is committed to delivering recruitment solutions
+              Founded in 2026, TalenMo is committed to delivering recruitment solutions
               that help businesses grow and individuals succeed. TalenMo is powered by
               experienced professionals who understand both talent and business needs,
               ensuring the right fit every time. We promote long-term workforce solutions
